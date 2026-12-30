@@ -1,9 +1,9 @@
 package meow.binary.scavenger.client.screen.widget;
 
-import com.mojang.blaze3d.pipeline.BlendFunction;
-import com.mojang.blaze3d.pipeline.ColorTargetState;
 import com.mojang.blaze3d.pipeline.RenderPipeline;
-import com.mojang.blaze3d.platform.BlendFactor;
+import com.mojang.blaze3d.pipeline.color.BlendFactor;
+import com.mojang.blaze3d.pipeline.color.BlendFunction;
+import com.mojang.blaze3d.pipeline.color.ColorTargetState;
 import it.hurts.shatterbyte.shatterlib.ShatterLib;
 import it.hurts.shatterbyte.shatterlib.client.animation.Tween;
 import it.hurts.shatterbyte.shatterlib.client.animation.easing.EaseType;
