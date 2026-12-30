@@ -19,6 +19,11 @@ jobs:
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
+            - name: Find 26.4 Render Classes
+        run: |
+          ./gradlew :common:createMinecraftArtifacts
+          find common/build -name "*.jar" -exec unzip -l {} + | grep -E "RenderPipelines|BlendFunction|ColorTargetState|BlendFactor" | sort -u
+
       - name: Build with Gradle
         run: ./gradlew build
 
