@@ -70,6 +70,10 @@ processResources {
 
 repositories {
     maven {
+        name = "Minecraft Libraries"
+        url = "https://minecraft.net"
+    }
+    maven {
         name = "Shatterbyte"
         url = "https://maven.shatterbyte.com/releases"
     }
